@@ -6,7 +6,7 @@ It can also record a whole screen or a single window, and can record an emulator
 
 | | Version | Status |
 |---|---|---|
-| **Windows** | 2.0.2 | Current release, with automatic updates. |
+| **Windows** | 2.1.14 | Current release, with automatic updates. |
 
 ## Install
 
@@ -27,7 +27,7 @@ On the first start the app asks for a key, which you get from the person who sha
 ## Record
 
 1. Start your emulator and open Kingshot.
-2. In Kingshot Recorder, pick the emulator, a screen or a window to record. You can record two sources at once (for example an emulator and the whole screen).
+2. In Kingshot Recorder, pick the emulator, a screen or a window to record. You can record two sources at once (for example an emulator and the whole screen). With two emulator instances, you can switch which instance is the second source during a dual recording, and the sound follows the instance.
 3. Choose a **quality**: Small, Balanced, High, Very high or Maximum (about 3 to 13.5 GB per hour). High is the usual choice.
 4. Press **Start recording**, play, and press **Stop & save** when you are done.
 
