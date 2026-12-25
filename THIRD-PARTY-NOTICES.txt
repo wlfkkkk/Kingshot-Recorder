@@ -6,20 +6,27 @@ The program ships with, and uses, the following third-party software. These comp
 copyright notice above: each stays under its own license, which is given or linked below. They are used unmodified,
 as separate programs or libraries.
 
-
-1. FFmpeg 7.0.2 ("full" shared build by gyan.dev) - ffmpeg.exe, ffprobe.exe and the avcodec / avformat / avutil /
-   avfilter / avdevice / swscale / swresample / postproc DLLs next to them
-   License: GNU General Public License, version 3 or later (the build is configured with --enable-gpl and
-   --enable-version3; it also contains components under other free licenses, e.g. LGPL, BSD, MIT).
-   Copyright (c) 2000-2024 the FFmpeg developers.
-   Program: https://ffmpeg.org/   Windows build: https://www.gyan.dev/ffmpeg/builds/
+1. FFmpeg 9.1 (a smaller shared build made for this program) - ffmpeg.exe, ffprobe.exe and the avcodec / avformat /
+   avutil / avfilter / avdevice / swscale / swresample DLLs next to them
+   License: GNU General Public License, version 2 or later (the build is configured with --enable-gpl and contains
+   x264 and x265). Copyright (c) 2000-2026 the FFmpeg developers.
    License text: GPL-3.0.txt (included next to this file), also https://www.gnu.org/licenses/gpl-3.0.html
-   The exact build used: https://github.com/GyanD/codexffmpeg/releases/tag/7.0.2
-     (file ffmpeg-7.0.2-full_build-shared.zip)
-   Corresponding source code (the unmodified 7.0.2 release): https://ffmpeg.org/releases/ffmpeg-7.0.2.tar.xz
-   (the sources of the libraries it was built with are listed on the gyan.dev builds page). Kingshot Recorder starts
-   ffmpeg and ffprobe as separate programs and does not link to them. You may replace ffmpeg.exe and its DLLs with
-   another build of the same major version.
+   Program: https://ffmpeg.org/
+   Corresponding source code (the unmodified 9.1 release): https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+   Libraries built into it: x264 0.165.3222 (GPL 2 or later, https://www.videolan.org/developers/x264.html), x265 4.4 (GPL 2 or
+   later, https://github.com/Multicorewareinc/x265, with the patches of the MSYS2 package mingw-w64-x265), dav1d
+   1.5.5 (BSD 2-Clause, https://code.videolan.org/videolan/dav1d), zimg 3.0.6 (WTFPL,
+   https://github.com/sekrit-twc/zimg), oneVPL 2.17 (MIT, https://github.com/intel/libvpl), and the headers
+   nv-codec-headers 12.1.14.0 and AMD AMF 1.5.3 (MIT). It was built with the MSYS2 GCC toolchain
+   (https://packages.msys2.org/, which also has the sources of these packages); it contains parts of the GCC runtime
+   (GPL 3 or later with the GCC Runtime Library Exception 3.1).
+   The configuration is printed by "ffmpeg -buildconf". Where to get the source: it is attached to the same GitHub
+   release as the program (https://github.com/wlfkkkk/Kingshot-Recorder/releases): the file
+   FFMPEG-9.1-SOURCE-OFFER.zip (the build script, the configure line, the x265 patches and SOURCES.md, which lists
+   every source archive with its SHA-256) and the source archives named in SOURCES.md (FFmpeg 9.1, x264, x265 4.4 and
+   the other libraries above). Every release that contains this FFmpeg carries them.
+   Kingshot Recorder starts ffmpeg and ffprobe as separate programs and does not link to them. You may replace
+   ffmpeg.exe and its DLLs with another build of the same major version.
 
 2. scrcpy 5.0.1 - the tools\scrcpy folder (scrcpy.exe, scrcpy-server, adb.exe and its DLLs, SDL3, libusb and the
    FFmpeg libraries it bundles)
@@ -32,22 +39,23 @@ as separate programs or libraries.
 3. NumPy 2.3.5 - the tools\numpy and tools\numpy.libs folders
    License: BSD 3-Clause (with the licenses of the libraries bundled in its wheel, such as OpenBLAS).
    Copyright (c) 2005-2025, NumPy Developers.
-   Source and license: https://numpy.org/   The full text is included as tools\numpy-2.3.5.dist-info\LICENSE.txt.
+   Source and license: https://numpy.org/   The full text is included as tools\licenses\NUMPY-LICENSE.txt.
    The numpy.libs folder holds OpenBLAS (BSD 3-Clause, Copyright (c) 2011-2014 The OpenBLAS Project;
    https://github.com/OpenMathLib/OpenBLAS/) and the Microsoft Visual C++ runtime (msvcp140). NumPy's license text
    also covers the GCC runtime library libgfortran (GPL-3.0-or-later with the GCC Runtime Library Exception 3.1,
    https://gcc.gnu.org/git/?p=gcc.git;a=tree;f=libgfortran); that library is not part of this program's files, and
-   the text is kept in the NumPy license file above in case a build contains it.
+   the text is kept in that NumPy license file in case a build contains it.
 
 4. Microsoft Visual C++ runtime files (VCRUNTIME140.dll, VCRUNTIME140_1.dll, msvcp140): redistributable files of
    Microsoft Visual Studio, used under Microsoft's redistribution terms.
 
 5. Other components, each under a permissive license (MIT, BSD, PSF or similar):
    - Python 3.14 and its standard library, including Tcl/Tk (the Tk license terms are included in tools\_tk_data)
-   - PyYAML, charset-normalizer
-   - Velopack (installer and updater)
-   - windows-capture and PyAudioWPatch (window and sound capture)
-   Their license texts are in the corresponding folders next to the program, or at the projects' web pages.
+   - Velopack (installer and updater; MIT)
+   - windows-capture (window capture; MIT) and PyAudioWPatch (sound capture; Apache License 2.0)
+   Their license texts, and those of dav1d, zimg, oneVPL and AMD AMF named in item 1, are in
+   tools\licenses\THIRD-PARTY-LICENSES.txt. The Tk terms are in tools\_tk_data, the Apache License 2.0 text in
+   tools\scrcpy\LICENSE.txt, and the GPL text in tools\licenses\GPL-3.0.txt.
 
-If you believe a component is missing from this list, or you would like a copy of any source code mentioned above,
-use the contact given on the project's GitHub page.
+If you believe a component is missing from this list, or you would like a copy of any source code mentioned above that is
+not in FFMPEG-9.1-SOURCE-OFFER.zip, say so on the project's GitHub page (https://github.com/wlfkkkk/Kingshot-Recorder).
