@@ -6,7 +6,7 @@ It can also record a whole screen or a single window, and can record an emulator
 
 | | Version | Status |
 |---|---|---|
-| **Windows** | 2.1.15 | Current release, with automatic updates. |
+| **Windows** | 2.1.16 | Current release, with automatic updates. |
 
 ## Install
 
@@ -14,7 +14,7 @@ It can also record a whole screen or a single window, and can record an emulator
 2. It installs for your user only, with no admin rights, and adds a Start menu and Desktop shortcut. The installed program is about 110 MB.
 3. Windows may show "Windows protected your PC" because the installer is not signed. Click **More info** and then **Run anyway**.
 
-**You need:** Windows 10 or 11 (64-bit), and LDPlayer 9 or BlueStacks 5 with ADB turned on in the emulator's settings. A graphics card is optional (see below).
+**You need:** Windows 10 or 11 (64-bit), and LDPlayer 9, BlueStacks 5 or MuMuPlayer 12 with ADB turned on in the emulator's settings. MuMuPlayer support is new in 2.1.16 and has not been tested on a real MuMuPlayer yet, so make a short test recording first. A graphics card is optional (see below).
 
 ## Updates
 
