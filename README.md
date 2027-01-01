@@ -6,7 +6,7 @@ It can also record a whole screen or a single window, and can record an emulator
 
 | | Version | Status |
 |---|---|---|
-| **Windows** | 2.1.16 | Current release, with automatic updates. |
+| **Windows** | 2.1.17 | Current release, with automatic updates. |
 
 ## Install
 
